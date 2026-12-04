@@ -1,6 +1,6 @@
 # querying.ai plugins
 
-Plugins that connect AI coding agents to [querying.ai](https://querying.ai): answers and cited sources from ChatGPT, Gemini, Perplexity, Google AI Overviews, Copilot and other AI engines, prompt research, and GEO monitors.
+Plugins that connect AI coding agents to [querying.ai](https://querying.ai): answers and cited sources from ChatGPT, Gemini, Perplexity, Google AI Overviews, Copilot and other AI engines, web search and scraping, prompt research, online store and social reads, Brand Index intelligence, ad libraries, and GEO monitors.
 
 Every client talks to the remote MCP server `https://mcp.querying.ai/mcp`. The first time the agent uses it, your browser opens the querying.ai sign-in page; approve the connection and the agent is connected to your account. You can see and disconnect connected apps at https://querying.ai/dashboard/keys.
 
@@ -19,11 +19,19 @@ Codex:
 
 ```bash
 codex plugin marketplace add OPACTOR-DEV/querying-plugins
+codex plugin add querying@querying
+codex mcp login querying
 ```
 
-Then open the plugin directory in Codex and install `querying.ai`. If Codex does not open the sign-in page, run `codex mcp login querying`.
+The last command opens the sign-in page in your browser if Codex has not opened it already.
 
-Cursor: add this repository as a plugin marketplace and install `querying`. Cursor shows a Connect button for the server.
+Cursor:
+
+```bash
+cursor-agent plugin marketplace add https://github.com/OPACTOR-DEV/querying-plugins
+```
+
+Then open `/plugins` in Cursor Agent and install `querying`, and click Connect (or sign in from `/mcp`).
 
 Gemini CLI:
 
@@ -39,7 +47,7 @@ Any other MCP client: add a Streamable HTTP server at `https://mcp.querying.ai/m
 
 - `plugins/querying/`: the plugin for Claude Code, Codex and Cursor (manifests, MCP config, skill, icons).
 - `gemini-extension.json`, `GEMINI.md`: the Gemini CLI extension at the repository root.
-- `skills/querying/`: the skill, copied into `plugins/querying/skills/` by `node scripts/sync-skill.mjs`.
+- `skills/querying/`: the skill, copied into `plugins/querying/skills/` and `GEMINI.md` by `node scripts/sync-skill.mjs`.
 - `server.json`: the MCP Registry entry.
 
-Docs: https://docs.querying.ai. License: MIT.
+Docs: https://docs.querying.ai/prompting-mcp. CLI: `npm install -g @querying/cli` (https://docs.querying.ai/cli). License: MIT.

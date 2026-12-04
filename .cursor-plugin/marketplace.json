@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "querying",
-      "source": "querying",
+      "source": "plugins/querying",
       "description": "Ask ChatGPT, Gemini, Perplexity, Google AI and other AI answer engines a question and get the answer with its sources. Research prompts and track brand visibility with GEO monitors."
     }
   ]
