@@ -1,6 +1,6 @@
 # querying.ai plugins
 
-Plugins that connect AI coding agents to [querying.ai](https://querying.ai): answers and cited sources from ChatGPT, Gemini, Perplexity, Google AI Overviews, Copilot and other AI engines, web search and scraping, prompt research, online store and social reads, Brand Index intelligence, ad libraries, and GEO monitors.
+Plugins that connect AI coding agents to [querying.ai](https://querying.ai): answers and cited sources from ChatGPT, Gemini, Perplexity, Google AI Overviews, Copilot and other AI engines, web search and scraping, prompt research, online store and social reads, ad libraries, and GEO monitors.
 
 Every client talks to the remote MCP server `https://mcp.querying.ai/mcp`. The first time the agent uses it, your browser opens the querying.ai sign-in page; approve the connection and the agent is connected to your account. You can see and disconnect connected apps at https://querying.ai/dashboard/keys.
 
