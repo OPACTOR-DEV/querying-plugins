@@ -9,7 +9,7 @@ Every client talks to the remote MCP server `https://mcp.querying.ai/mcp`. The f
 Claude Code:
 
 ```bash
-claude plugin marketplace add OPACTOR-DEV/querying-plugins
+claude plugin marketplace add anymorph-dev/querying-plugins
 claude plugin install querying@querying
 ```
 
@@ -18,7 +18,7 @@ Then run `/mcp` and choose Authenticate for `querying`.
 Codex:
 
 ```bash
-codex plugin marketplace add OPACTOR-DEV/querying-plugins
+codex plugin marketplace add anymorph-dev/querying-plugins
 codex plugin add querying@querying
 codex mcp login querying
 ```
@@ -28,7 +28,7 @@ The last command opens the sign-in page in your browser if Codex has not opened 
 Cursor:
 
 ```bash
-cursor-agent plugin marketplace add https://github.com/OPACTOR-DEV/querying-plugins
+cursor-agent plugin marketplace add https://github.com/anymorph-dev/querying-plugins
 ```
 
 Then open `/plugins` in Cursor Agent and install `querying`, and click Connect (or sign in from `/mcp`).
@@ -36,7 +36,7 @@ Then open `/plugins` in Cursor Agent and install `querying`, and click Connect (
 Gemini CLI:
 
 ```bash
-gemini extensions install https://github.com/OPACTOR-DEV/querying-plugins
+gemini extensions install https://github.com/anymorph-dev/querying-plugins
 ```
 
 Then run `/mcp auth querying`.
