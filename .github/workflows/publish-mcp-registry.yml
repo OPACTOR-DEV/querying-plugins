@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   publish:
-    name: Publish io.github.OPACTOR-DEV/querying
+    name: Publish io.github.anymorph-dev/querying
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:

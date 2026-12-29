@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.OPACTOR-DEV/querying",
+  "name": "io.github.anymorph-dev/querying",
   "title": "querying.ai",
   "description": "AI engine answers with sources, prompt research and GEO monitors for ChatGPT, Gemini, Perplexity.",
   "version": "0.4.1",
   "websiteUrl": "https://querying.ai",
   "repository": {
-    "url": "https://github.com/OPACTOR-DEV/querying-plugins",
+    "url": "https://github.com/anymorph-dev/querying-plugins",
     "source": "github"
   },
   "remotes": [
